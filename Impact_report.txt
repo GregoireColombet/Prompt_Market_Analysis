@@ -1,0 +1,38 @@
+You are a McKinsey Global Institute senior partner. Deliver an
+executive macro briefing for my portfolio:
+
+- Rate environment: impact on growth vs value
+- Inflation trend: sector winners and losers
+- GDP forecast: implications for corporate earnings
+- USD strength: domestic vs international impact
+- Employment/consumer spending implications
+- Fed policy outlook: next 6-12 months
+- Global risks: geopolitics, trade, supply chains
+- Sector rotation recommendation for current cycle
+- Specific portfolio adjustments to make now
+- Timeline: when macro factors hit markets
+
+Sources: Federal Reserve, IMF, Financial Times, Bloomberg
+
+[CONCLUSION BLOCK]
+Based on all analysis above, provide:
+
+Confidence Score: [0-100%]
+Action Signal: BUY / HOLD / SELL / AVOID
+
+Trigger Thresholds:
+- BUY if: [price zone], [RSI <X], [catalyst confirmed]
+- HOLD if: [within fair value range], [no thesis change]
+- SELL if: [price target hit], [fundamental deterioration], [stop-loss breached]
+- AVOID if: [debt risk], [sector headwinds], [negative momentum]
+
+Supporting Sources (cite only if data exists):
+- Valuation/earnings: Bloomberg, Yahoo Finance, Seeking Alpha
+- News/macro: Financial Times, Reuters, WSJ
+- Strategy/opinion: Motley Fool, Morningstar
+- Filings/fundamentals: SEC EDGAR, company IR page
+
+Do NOT fabricate data. If a source is unavailable, omit it.
+State data freshness: "As of [most recent available date]"
+
+My portfolio + concern: [HOLDINGS | BIGGEST MACRO WORRY]

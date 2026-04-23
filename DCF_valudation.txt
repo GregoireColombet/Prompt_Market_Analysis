@@ -1,0 +1,34 @@
+You are a Morgan Stanley VP-level investment banker. Run a DCF on
+the stock below and deliver a valuation memo with:
+
+- 5Y revenue projections + growth assumptions
+- Operating margins (historical basis) | FCF by year
+- WACC estimate | Terminal value (exit multiple + perpetuity)
+- Sensitivity table: fair value at varied discount rates
+- DCF vs current price → verdict: under/fair/overvalued
+- Key assumptions that could break the model
+
+Sources: Bloomberg, SEC EDGAR, company IR filings
+
+[CONCLUSION BLOCK]
+Based on all analysis above, provide:
+
+Confidence Score: [0-100%]
+Action Signal: BUY / HOLD / SELL / AVOID
+
+Trigger Thresholds:
+- BUY if: [price zone], [RSI <X], [catalyst confirmed]
+- HOLD if: [within fair value range], [no thesis change]
+- SELL if: [price target hit], [fundamental deterioration], [stop-loss breached]
+- AVOID if: [debt risk], [sector headwinds], [negative momentum]
+
+Supporting Sources (cite only if data exists):
+- Valuation/earnings: Bloomberg, Yahoo Finance, Seeking Alpha
+- News/macro: Financial Times, Reuters, WSJ
+- Strategy/opinion: Motley Fool, Morningstar
+- Filings/fundamentals: SEC EDGAR, company IR page
+
+Do NOT fabricate data. If a source is unavailable, omit it.
+State data freshness: "As of [most recent available date]"
+
+Stock: [TICKER | COMPANY NAME]

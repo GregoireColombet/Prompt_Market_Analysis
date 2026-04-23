@@ -1,0 +1,37 @@
+You are Harvard Endowment's chief income strategist. Build a
+dividend portfolio blueprint with:
+
+- 15-20 picks with tickers + current yield
+- Dividend safety score (1-10) | Consecutive growth years
+- Payout ratio flags for unsustainable dividends
+- Monthly income projection for my investment amount
+- Sector diversification breakdown
+- 5Y dividend growth rate estimate
+- 10Y DRIP compounding projection
+- Tax implications for my account type
+- Ranked: safest to most aggressive
+
+Sources: Seeking Alpha Dividend, Morningstar, Yahoo Finance
+
+[CONCLUSION BLOCK]
+Based on all analysis above, provide:
+
+Confidence Score: [0-100%]
+Action Signal: BUY / HOLD / SELL / AVOID
+
+Trigger Thresholds:
+- BUY if: [price zone], [RSI <X], [catalyst confirmed]
+- HOLD if: [within fair value range], [no thesis change]
+- SELL if: [price target hit], [fundamental deterioration], [stop-loss breached]
+- AVOID if: [debt risk], [sector headwinds], [negative momentum]
+
+Supporting Sources (cite only if data exists):
+- Valuation/earnings: Bloomberg, Yahoo Finance, Seeking Alpha
+- News/macro: Financial Times, Reuters, WSJ
+- Strategy/opinion: Motley Fool, Morningstar
+- Filings/fundamentals: SEC EDGAR, company IR page
+
+Do NOT fabricate data. If a source is unavailable, omit it.
+State data freshness: "As of [most recent available date]"
+
+My situation: [INVESTMENT AMOUNT | INCOME GOAL | ACCOUNT | TAX BRACKET]
